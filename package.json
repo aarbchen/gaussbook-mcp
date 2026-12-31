@@ -1,0 +1,48 @@
+{
+  "name": "gaussbook-mcp",
+  "version": "1.1.3",
+  "mcpName": "com.gaussbook/mcp",
+  "description": "Model Context Protocol (MCP) server for vendor-customer bill offsets, Multi-LLC intercompany eliminations, ABL cross-aging diagnostics, and GAAP Account 2190 journal entries across QuickBooks, Xero, NetSuite, and Zoho Books.",
+  "license": "MIT",
+  "author": "GaussBook LLC <founder@gaussbook.com> (https://gaussbook.com)",
+  "homepage": "https://gaussbook.com/mcp-connect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aarbchen/gaussbook-mcp.git"
+  },
+  "bugs": {
+    "url": "https://gaussbook.com/support"
+  },
+  "bin": {
+    "gaussbook-mcp": "./bin/gaussbook-mcp.js"
+  },
+  "main": "./bin/gaussbook-mcp.js",
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "smithery.yaml",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "accounting",
+    "quickbooks",
+    "quickbooks-desktop",
+    "iif",
+    "xero",
+    "netsuite",
+    "zoho-books",
+    "intercompany",
+    "contra-offset",
+    "trial-balance",
+    "gaap",
+    "finance"
+  ]
+}
