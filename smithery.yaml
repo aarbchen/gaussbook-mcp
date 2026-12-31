@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      gaussbookMcpKey:
+        type: string
+        description: Optional GaussBook Workspace Key for minted counterparty sign-off links. Leave blank for all 10 calculation, aging, Multi-LLC, ABL, and GAAP certificate verification tools.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/gaussbook-mcp.js'],
+      env: config && config.gaussbookMcpKey ? { GAUSSBOOK_MCP_KEY: config.gaussbookMcpKey } : {}
+    })

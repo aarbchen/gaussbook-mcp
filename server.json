@@ -1,0 +1,53 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gaussbook/mcp",
+  "title": "GaussBook Accounting & Contra Offset",
+  "description": "Zero-cash vendor-customer bill offsets, multi-LLC eliminations, and GAAP ASC 405-20-40-1 checks.",
+  "websiteUrl": "https://gaussbook.com/mcp-connect",
+  "version": "1.1.2",
+  "repository": {
+    "url": "https://github.com/aarbchen/gaussbook-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gaussbook.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://gaussbook.com/favicon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://gaussbook.com/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "gaussbook-mcp",
+      "version": "1.1.2",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gaussbook.com/mcp"
+    }
+  ]
+}
